@@ -10,7 +10,7 @@
 
 ## 📌 Executive Summary
 
-This project delivers an end-to-end analytical solution designed to identify key drivers of customer attrition and quantify revenue leakage for a telecommunications provider[cite: 8, 10]. Utilizing Python for data preprocessing (`scripts/data_cleaning.py`) and Tableau for interactive business intelligence, this two-page dashboard suite translates **7,043** customer profiles into actionable executive retention strategies.
+This project delivers an end-to-end analytical solution designed to identify key drivers of customer attrition and quantify revenue leakage for a telecommunications provider. Utilizing Python for data preprocessing (`scripts/data_cleaning.py`) and Tableau for interactive business intelligence, this two-page dashboard suite translates **7,043** customer profiles into actionable executive retention strategies.
 
 ---
 
