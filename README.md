@@ -83,5 +83,5 @@ This project delivers an end-to-end analytical solution designed to identify key
 │   └── Telco_Churn_Portfolio.pdf    
 ├── scripts/                                 # Data cleaning & feature engineering scripts
 │   └── data_cleaning.py                    
-├── Telco_Customer_Churn_Dashboard.twbx         # Packaged Tableau Workbook file
+├── Telco_Customer_Churn_Dashboard.twbx      # Packaged Tableau Workbook file
 └── README.md                                # Project documentation
