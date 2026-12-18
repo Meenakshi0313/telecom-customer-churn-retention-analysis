@@ -70,7 +70,7 @@ This project delivers an end-to-end analytical solution designed to identify key
 
 ## 🏗️ Data Architecture & Pipeline
 
-```text
+
 ├── assets/                                  # High-resolution dashboard screenshots
 │   ├── 1_Executive_Overview.png            
 │   └── 2_Customer_Intelligence.png         
