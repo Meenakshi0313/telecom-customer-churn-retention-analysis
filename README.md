@@ -1,6 +1,6 @@
 # 📊 Telecom Customer Churn & Revenue Risk Analysis
 
-> An Interactive Two-Page Tableau Suite & Python Data Pipeline[cite: 10]
+> An Interactive Two-Page Tableau Suite & Python Data Pipeline
 
 [![Tableau Public](https://img.shields.io/badge/Tableau%20Public-View%20Live-E97627?logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/meenakshi.singh1303/viz/Telecom_Customer_Churn_Dashboard_17953557265920/2_CustomerIntelligence)
 [![Python Script](https://img.shields.io/badge/Python%20Pipeline-data__cleaning.py-3776AB?logo=python&logoColor=white)](scripts/data_cleaning.py)
@@ -10,23 +10,23 @@
 
 ## 📌 Executive Summary
 
-This project delivers an end-to-end analytical solution designed to identify key drivers of customer attrition and quantify revenue leakage for a telecommunications provider[cite: 8, 10]. Utilizing Python for data preprocessing (`scripts/data_cleaning.py`) and Tableau for interactive business intelligence, this two-page dashboard suite translates **7,043** customer profiles into actionable executive retention strategies[cite: 8, 10, 11].
+This project delivers an end-to-end analytical solution designed to identify key drivers of customer attrition and quantify revenue leakage for a telecommunications provider[cite: 8, 10]. Utilizing Python for data preprocessing (`scripts/data_cleaning.py`) and Tableau for interactive business intelligence, this two-page dashboard suite translates **7,043** customer profiles into actionable executive retention strategies.
 
 ---
 
 ## 🎯 Key Business Findings
 
-* **Financial Exposure:** Overall churn sits at **26.54%**, accounting for **$2.86M** in total churn financial loss alongside realized revenue across tenure cohorts[cite: 8, 10].
-* **High-Risk Segment:** **Fiber Optic** customers show a **41.89%** churn rate overall, with high-risk segments reaching a **69.40%** Fiber Optic churn concentration[cite: 8, 9, 10].
-* **Service Protection Gap:** Customers with **0 Tech Protection add-ons** experience a **63.56%** churn rate on Fiber Optic lines, compared to **16.14%** for fully bundled (`3-4 Add-Ons`) accounts[cite: 9, 10].
-* **Pricing Threshold Elasticity:** Churn peaks in the **$70–$90/month** billing tier (**37.95%** churn rate) and remains elevated in **$90–$110** (**35.61%**) before dropping at **>$110** (**13.70%**)[cite: 9, 10].
+* **Financial Exposure:** Overall churn sits at **26.54%**, accounting for **$2.86M** in total churn financial loss alongside realized revenue across tenure cohorts.
+* **High-Risk Segment:** **Fiber Optic** customers show a **41.89%** churn rate overall, with high-risk segments reaching a **69.40%** Fiber Optic churn concentration.
+* **Service Protection Gap:** Customers with **0 Tech Protection add-ons** experience a **63.56%** churn rate on Fiber Optic lines, compared to **16.14%** for fully bundled (`3-4 Add-Ons`) accounts.
+* **Pricing Threshold Elasticity:** Churn peaks in the **$70–$90/month** billing tier (**37.95%** churn rate) and remains elevated in **$90–$110** (**35.61%**) before dropping at **>$110** (**13.70%**.
 
 ---
 
 ## 🖼️ Dashboard Previews
 
 ### Page 1: Executive Overview
-*High-level revenue risk tracking, hazard rate curves, contract/payment vulnerability, and realized vs. lost revenue across tenure cohorts[cite: 8, 11].*
+*High-level revenue risk tracking, hazard rate curves, contract/payment vulnerability, and realized vs. lost revenue across tenure cohorts.*
 
 <details>
 <summary>🔍 Click here to view Executive Overview Dashboard</summary>
@@ -36,7 +36,7 @@ This project delivers an end-to-end analytical solution designed to identify key
 </details>
 
 ### Page 2: Customer Intelligence & Service Penetration
-*Granular breakdown of Fiber Optic cohorts, tech protection unbundling matrices, price sensitivity elasticity, and high-risk segment heatmaps[cite: 9, 11].*
+*Granular breakdown of Fiber Optic cohorts, tech protection unbundling matrices, price sensitivity elasticity, and high-risk segment heatmaps.*
 
 <details>
 <summary>🔍 Click here to view Customer Intelligence Dashboard</summary>
@@ -73,15 +73,15 @@ This project delivers an end-to-end analytical solution designed to identify key
 ```text
 ├── assets/                                  # High-resolution dashboard screenshots
 │   ├── 1_Executive_Overview.png            
-│   └── 2_Customer_Intelligence.png         [cite: 11]
-├── data/                                    # Raw and transformed dataset files[cite: 11]
-│   ├── raw/                                [cite: 11]
-│   │   └── WA_Fn-UseC_-Telco-Customer-Churn.csv[cite: 11]
-│   └── processed/                          [cite: 11]
-│       └── Clean_Telco_Customer_Churn.csv  [cite: 11]
-├── docs/                                    # Executive PDF documentation[cite: 11]
-│   └── Telco_Churn_Portfolio_Draft.pdf     [cite: 11]
-├── scripts/                                 # Data cleaning & feature engineering scripts[cite: 11]
-│   └── data_cleaning.py                     [cite: 11]
-├── Telco_Churn_Portfolio_Draft.twbx         # Packaged Tableau Workbook file[cite: 11]
-└── README.md                                # Project documentation[cite: 11]
+│   └── 2_Customer_Intelligence.png         
+├── data/                                    # Raw and transformed dataset files
+│   ├── raw/                                
+│   │   └── WA_Fn-UseC_-Telco-Customer-Churn.csv
+│   └── processed/                         
+│       └── Clean_Telco_Customer_Churn.csv  
+├── docs/                                    # Executive PDF documentation
+│   └── Telco_Churn_Portfolio.pdf    
+├── scripts/                                 # Data cleaning & feature engineering scripts
+│   └── data_cleaning.py                    
+├── Telco_Customer_Churn_Dashboard.twbx         # Packaged Tableau Workbook file
+└── README.md                                # Project documentation
