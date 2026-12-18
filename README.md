@@ -69,8 +69,6 @@ This project delivers an end-to-end analytical solution designed to identify key
 ---
 
 ## 🏗️ Data Architecture & Pipeline
-
-
 ├── assets/                                  # High-resolution dashboard screenshots
 │   ├── 1_Executive_Overview.png            
 │   └── 2_Customer_Intelligence.png         
@@ -84,5 +82,5 @@ This project delivers an end-to-end analytical solution designed to identify key
 │   └── Telco_Customer_Churn_Dashboard.twbx  # Packaged Tableau Workbook file
 ├── scripts/                                 # Data cleaning & feature engineering scripts
 │   └── data_cleaning.py
-├── LICENSE                                      # MIT License
+├── LICENSE                                  # MIT License
 └── README.md                                # Project documentation
