@@ -3,7 +3,7 @@
 > An Interactive Two-Page Tableau Suite & Python Data Pipeline
 
 [![Tableau Public](https://img.shields.io/badge/Tableau_Public-Interactive_Dashboard-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/meenakshi.singh1303/viz/Telecom_Customer_Churn_Dashboard_17953557265920/2_CustomerIntelligence)
-[![Python Script](https://img.shields.io/badge/Python%20Pipeline-data__cleaning.py-3776AB?logo=python&logoColor=white)](scripts/data_cleaning.py)
+[![Python Script](https://img.shields.io/badge/Python_Pipeline-Data_Cleaning--3776AB?logo=python&logoColor=white)](scripts/data_cleaning.py)
 [![Case Study](https://img.shields.io/badge/Case%20Study-View%20Summary-2C3E50?style=for-the-badge&logo=readme&logoColor=white)](images/case-study-telecom.png)
 
 
