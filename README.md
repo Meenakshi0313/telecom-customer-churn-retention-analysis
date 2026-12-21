@@ -31,7 +31,7 @@ This project delivers an end-to-end analytical solution designed to identify key
 <details>
 <summary>🔍 Click here to view Executive Overview Dashboard</summary>
 
-![Page 1: Executive Overview](assets/1_Executive_Overview.png)
+![Page 1: Executive Overview](images/1_Executive_Overview.png)
 
 </details>
 
@@ -41,7 +41,7 @@ This project delivers an end-to-end analytical solution designed to identify key
 <details>
 <summary>🔍 Click here to view Customer Intelligence Dashboard</summary>
 
-![Page 2: Customer Intelligence & Service Penetration](assets/2_Customer_Intelligence.png)
+![Page 2: Customer Intelligence & Service Penetration](images/2_Customer_Intelligence.png)
 
 </details>
 
