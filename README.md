@@ -2,8 +2,9 @@
 
 > An Interactive Two-Page Tableau Suite & Python Data Pipeline
 
-[![Tableau Public](https://img.shields.io/badge/Tableau%20Public-View%20Live-E97627?logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/meenakshi.singh1303/viz/Telecom_Customer_Churn_Dashboard_17953557265920/2_CustomerIntelligence)
-[![Python Script](https://img.shields.io/badge/Python%20Pipeline-data__cleaning.py-3776AB?logo=python&logoColor=white)](scripts/data_cleaning.py)
+[![Tableau Public](https://img.shields.io/badge/Tableau_Public-Interactive_Dashboard-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/meenakshi.singh1303/viz/Telecom_Customer_Churn_Dashboard_17953557265920/2_CustomerIntelligence)
+[![Python Script](https://img.shields.io/badge/Python_Pipeline-Data_Cleaning-3776AB?style=for-the-badge&logo=python&logoColor=white)](scripts/data_cleaning.py)
+[![Case Study](https://img.shields.io/badge/Case%20Study-View%20Summary-2C3E50?style=for-the-badge&logo=readme&logoColor=white)](images/case-study-telecom.png)
 
 
 ---
@@ -31,7 +32,7 @@ This project delivers an end-to-end analytical solution designed to identify key
 <details>
 <summary>🔍 Click here to view Executive Overview Dashboard</summary>
 
-![Page 1: Executive Overview](assets/1_Executive_Overview.png)
+![Page 1: Executive Overview](images/1_Executive_Overview.png)
 
 </details>
 
@@ -41,7 +42,7 @@ This project delivers an end-to-end analytical solution designed to identify key
 <details>
 <summary>🔍 Click here to view Customer Intelligence Dashboard</summary>
 
-![Page 2: Customer Intelligence & Service Penetration](assets/2_Customer_Intelligence.png)
+![Page 2: Customer Intelligence & Service Penetration](images/2_Customer_Intelligence.png)
 
 </details>
 
