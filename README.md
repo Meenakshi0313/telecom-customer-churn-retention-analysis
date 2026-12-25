@@ -1,8 +1,8 @@
 # Telecom Customer Churn & Revenue Risk Analysis
 
-![Tableau Public](https://img.shields.io/badge/Tableau_Public-Interactive_Dashboard-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Python](https://img.shields.io/badge/Python-Data_Cleaning-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Case Study](https://img.shields.io/badge/Case_Study-View_Summary-334155?style=for-the-badge)
+[![Tableau Public](https://img.shields.io/badge/Tableau_Public-Interactive_Dashboard-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/meenakshi.singh1303/viz/Telecom_Customer_Churn_Dashboard_17953557265920/2_CustomerIntelligence)
+[![Python](https://img.shields.io/badge/Python-Data_Cleaning-3776AB?style=for-the-badge&logo=python&logoColor=white)](scripts/data_cleaning.py)
+[![Case Study](https://img.shields.io/badge/Case_Study-View_Summary-334155?style=for-the-badge)](images/case-study-telecom.png)
 
 An end-to-end analytical solution designed to identify key drivers of customer attrition and quantify revenue leakage for a telecommunications provider. Utilizing Python for data preprocessing (`scripts/data_cleaning.py`) and Tableau for interactive business intelligence, this two-page dashboard suite translates **7,043 customer profiles** into actionable executive retention strategies.
 
